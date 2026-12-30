@@ -1,4 +1,4 @@
-<%@ Page Title="Quản lý nhân viên" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="NhanVien.aspx.cs" Inherits="QLCHTT_WebForms_Frontend.NhanVien" %>
+< %@ Page Title="Quản lý nhân viên" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="NhanVien.aspx.cs" Inherits="QLCHTT_WebForms_Frontend.NhanVien" %>
 <asp:Content ID="Content1" ContentPlaceHolderID="MainContent" runat="server">
 <div class="page-heading"><div><h1>Quản lý nhân viên</h1><p>Quản lý hồ sơ nhân viên làm việc tại cửa hàng.</p></div></div>
 
@@ -16,6 +16,6 @@
                 AutoGenerateColumns="true" EmptyDataText="Database chưa có dữ liệu cho mục này."
                 EmptyDataRowStyle-CssClass="db-empty" />
           </div>
-          <div class="table-foot">Dữ liệu trong bảng được đọc trực tiếp từ SQL Server database QLCHTT.</div>
+          <div class="table-foot">Dữ liệu trong bảng được đọc trực tiếp từ SQL Server database QLCHTT.</div >
         </div>
 </asp:Content>
